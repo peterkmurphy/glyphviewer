@@ -15,3 +15,6 @@ v0.9, 25/09/2026 -- Same-origin remote-font proxy for preview (CORS bypass); shi
                     glyph table / preview styles as package static CSS; add tests;
                     migrate README to Markdown; clarify app license as BSD-3-Clause
                     (bundled FreeFonts remain GPL); align copyright years and changelogs.
+v0.9.1, 16/12/2026 -- Fixed: font proxy pins DNS and rejects redirects to blocked
+                    addresses. Packaging moved to pyproject.toml. CI runs
+                    test/audit/build via the shared workflow.

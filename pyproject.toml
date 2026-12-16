@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "glyphviewer"
-version = "0.9"
+version = "0.9.1"
 description = "A Django app for examining web fonts and the characters they contain."
 readme = "README.md"
 license = { text = "BSD-3-Clause" }
