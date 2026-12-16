@@ -51,7 +51,12 @@ class FontFetchValidationTests(SimpleTestCase):
             validate_remote_font_url("https://user:pass@example.com/font.woff")
 
     def test_allows_public_https_url(self):
-        validate_remote_font_url("https://example.com/fonts/sample.woff2")
+        # Hermetic: do not DNS-resolve example.com on CI runners.
+        with patch(
+            "glyphviewer.font_fetch._resolve_host_ips",
+            return_value=[ipaddress.ip_address("93.184.216.34")],
+        ):
+            validate_remote_font_url("https://example.com/fonts/sample.woff2")
 
 
 class FontFetchDownloadTests(SimpleTestCase):
