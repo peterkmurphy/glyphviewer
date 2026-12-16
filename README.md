@@ -137,6 +137,14 @@ rejects:
 - Hostnames such as `localhost`, `*.local`, `*.internal`; and,
 - Private, loopback, link-local, and other non-public addresses.
 
+## Testing
+
+From the package root (after `pip install -e . pytest pytest-django`):
+
+```bash
+pytest tests -q
+```
+
 ## Versions
 
 * 0.1 (June 11th 2011) - Initial release.
