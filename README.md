@@ -47,7 +47,7 @@ This provides three routes:
 | Path | Name | Role |
 |------|------|------|
 | `…/` | (index) | Form and analysis |
-| `…/doc/` | | In-app documentation |
+| `…/doc/` | `glyphviewer:doc` | In-app documentation |
 | `…/font/` | `glyphviewer:font-proxy` | Same-origin serve of remote fonts |
 
 The `font/` route is explained more in **Remote fonts, the same-origin policy, and CORS** below.
@@ -157,6 +157,7 @@ pytest tests -q
 * 0.8 (December 10th 2020) - Better representation of font header information as text; better use of urllib for Python 3.
 * 0.9 (September 25th 2026) - Same-origin remote-font proxy for preview (CORS bypass); ship glyph table / preview styles as package static CSS; add tests; migrate README to Markdown; clarify app license as BSD-3-Clause (bundled FreeFonts remain GPL); align copyright years and changelogs.
 * 0.9.1 (December 16th 2026) - Font proxy DNS pinning and redirect SSRF hardening; packaging on pyproject.toml; shared CI.
+* 0.9.2 (December 16th 2026) - Name the doc route as glyphviewer:doc in README and in-app documentation.
 
 ## Copyright
 

@@ -18,3 +18,5 @@ v0.9, 25/09/2026 -- Same-origin remote-font proxy for preview (CORS bypass); shi
 v0.9.1, 16/12/2026 -- Fixed: font proxy pins DNS and rejects redirects to blocked
                     addresses. Packaging moved to pyproject.toml. CI runs
                     test/audit/build via the shared workflow.
+v0.9.2, 16/12/2026 -- Fixed: document the glyphviewer:doc URL name in README and
+                    the in-app doc page routes table.
