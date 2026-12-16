@@ -221,8 +221,8 @@ urlpatterns = [
   <p>
     Glyphviewer already comes with its own set of fonts from the
     <a href="https://savannah.gnu.org/projects/freefont/">Free UCS Outline Fonts</a>.
-    Those bundled fonts remain under their own GPL terms; the Glyphviewer application
-    code is BSD-3-Clause. In production, they can be moved into the correct directory via:
+    Those bundled fonts remain under their own GPL terms; Glyphviewer is licensed using
+    BSD-3. In production, they can be moved into the correct directory via:
   </p>
   <pre><code class="language-bash">python manage.py collectstatic
 </code></pre>
@@ -372,7 +372,7 @@ urlpatterns = [
   <h2>History</h2>
   <ul>
     <li>0.1 (June 11th 2011) - Initial release.</li>
-    <li>0.2 (June 28th 2013) - Added setup script to create a PyPI package. Removed bugs.</li>
+    <li>0.2 (June 28th 2013) - Added setup script to create a PyPI package. Fixed bugs.</li>
     <li>
       0.3 (February 15th 2014) - Made compatible with Mezzanine and Bootstrap, changed
       styles for errors, now handles empty local directories.
@@ -393,6 +393,12 @@ urlpatterns = [
       0.9 (September 25th 2026) - Same-origin remote-font proxy for preview (CORS bypass); ship glyph table / preview styles as package
       static CSS; add tests; migrate README to Markdown; clarify app license as BSD-3-Clause (bundled FreeFonts remain GPL);
       align copyright years and changelogs.
+    </li>
+    <li>0.9.1 (December 16th 2026) - Font proxy DNS pinning and redirect SSRF hardening; packaging on pyproject.toml; shared CI.</li>
+    <li>0.9.2 (December 16th 2026) - Name the doc route as glyphviewer:doc in README and in-app documentation.</li>
+    <li>
+      0.9.3 (December 16th 2026) - Clarify license wording (BSD-3 / FreeFont GPL) in README and in-app documentation;
+      sync History on the doc page with README and CHANGES.
     </li>
   </ul>
   <h2 id="techappendix">Glossary</h2>
@@ -435,5 +441,5 @@ urlpatterns = [
   </dl>
   <p class="textaligncenter">
     <em>Copyright © <a href="/">Peter Murphy</a>
-    2011-{% now "Y" %}. Application code BSD-3-Clause; bundled FreeFonts remain GPL.</em></p>
+    2011-{% now "Y" %}. Glyphviewer is licensed using BSD-3; the bundled FreeFont files remain licensed under GPL.</em></p>
 {% endblock %}

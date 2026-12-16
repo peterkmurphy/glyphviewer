@@ -67,7 +67,7 @@ Either way, your browser will list these fonts as coming from the `{STATIC_URL}/
 
 Glyphviewer already comes with its own set of fonts from the
 [Free UCS Outline Fonts](https://savannah.gnu.org/projects/freefont/). Those bundled
-fonts remain under their own GPL terms; the Glyphviewer application code is BSD-3-Clause
+fonts remain under their own GPL terms; Glyphviewer is licensed using BSD-3
 (see [LICENSE.txt](LICENSE.txt)). In production, the fonts can be moved into the correct
 directory via:
 
@@ -158,11 +158,12 @@ pytest tests -q
 * 0.9 (September 25th 2026) - Same-origin remote-font proxy for preview (CORS bypass); ship glyph table / preview styles as package static CSS; add tests; migrate README to Markdown; clarify app license as BSD-3-Clause (bundled FreeFonts remain GPL); align copyright years and changelogs.
 * 0.9.1 (December 16th 2026) - Font proxy DNS pinning and redirect SSRF hardening; packaging on pyproject.toml; shared CI.
 * 0.9.2 (December 16th 2026) - Name the doc route as glyphviewer:doc in README and in-app documentation.
+* 0.9.3 (December 16th 2026) - Clarify license wording (BSD-3 / FreeFont GPL) in README and in-app documentation; sync History on the doc page with README and CHANGES.
 
 ## Copyright
 
 The **Glyphviewer** application code is copyright (c) 2011-2026
 [Peter Murphy](http://www.pkmurphy.com.au/)
-<peterkmurphy@gmail.com>, and is licensed under the BSD-3-Clause terms in
+<peterkmurphy@gmail.com>, and is licensed under BSD-3 terms in
 [LICENSE.txt](LICENSE.txt). Bundled [Free UCS Outline Fonts](https://savannah.gnu.org/projects/freefont/)
 remain under their own GPL terms.
